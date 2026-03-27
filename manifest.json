@@ -1,0 +1,30 @@
+{
+  "name": "HuyTech Skill Catalog",
+  "version": "1.0.0",
+  "description": "Reusable skill catalog for Sophie Agent",
+  "author": "huytech",
+  "updatedAt": "2026-03-27",
+  "skills": [
+    {
+      "slug": "code-reviewer",
+      "name": "Code Reviewer",
+      "description": "Review code changes for bugs, risks, regressions, and test gaps.",
+      "files": ["SKILL.md", "review-checklist.md"],
+      "tags": ["engineering", "quality", "review"]
+    },
+    {
+      "slug": "api-tester",
+      "name": "API Tester",
+      "description": "Design and run API test flows with curl and validation scripts.",
+      "files": ["SKILL.md", "smoke-test.sh", "assert-response.py"],
+      "tags": ["api", "testing", "qa"]
+    },
+    {
+      "slug": "git-helper",
+      "name": "Git Helper",
+      "description": "Assist with safe git workflows, branch hygiene, and release prep.",
+      "files": ["SKILL.md", "commit-template.md", "changelog-helper.js"],
+      "tags": ["git", "workflow", "release"]
+    }
+  ]
+}
